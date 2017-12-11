@@ -4,9 +4,10 @@ Welcome to the OttoDIY_mBlock_Extension wiki!
   
   View detail here for build your own robot:
   [ottodiy.com](ottodiy.com)
-  
-  See here for how to build your own one: [Build](https://www.hackster.io/cparrapa/otto-diy-build-your-own-robot-in-one-hour-5f2a1c)
+    
 ![Otto](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/Otto.png)
+
+How to build and assembly Otto Robot (https://www.hackster.io/cparrapa/otto-diy-build-your-own-robot-in-one-hour-5f2a1c)
 
 # Scratch programming Otto with mBlock
   mBlock V3 is an opensource software released by MakeBlock ([Makeblock](makeblock.com)) for easy programming Robot by Drop and Drag blocks.  Based on Scratch 2.0 (MIT), beside sharing the great Feature of Scratch, mBlock also intergrate an Arduino Code generator for upload program into Arduino based Hardware. 
