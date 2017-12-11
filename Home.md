@@ -4,7 +4,8 @@ Welcome to the OttoDIY_mBlock_Extension wiki!
   
   View detail here for build your own robot:
   [ottodiy.com](ottodiy.com)
-
+  
+  See here for how to build your own one: [Build](https://www.hackster.io/cparrapa/otto-diy-build-your-own-robot-in-one-hour-5f2a1c)
 ![Otto](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/Otto.png)
 
 # Scratch programming Otto with mBlock
