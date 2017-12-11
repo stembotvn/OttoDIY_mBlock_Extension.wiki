@@ -1,6 +1,6 @@
 # Preparing Hardware 
 
-OttoDIY Extension is built from C++ library by Hien Phan with many extended feature such as Buttons, Light Sensor, Sound Sensor, LED Matrix Mouth, Melody Buzzer. Please connect the Hardware according to the README.md mentioned. 
+OttoDIY Extension is built from C++ library by STEMbot with many extended feature such as Buttons, Light Sensor, Sound Sensor, LED Matrix Mouth, Melody Buzzer. Please connect the Hardware according to the README.md mentioned. 
 
 <img src="https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/connection.png" width="500" align="center">
 
