@@ -14,7 +14,7 @@ How to build and assembly Otto Robot (https://www.hackster.io/cparrapa/otto-diy-
 
 ![Scratch](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/Scratch.png)
 
-This Extension is made for Otto can be programed with Scratch Language in the mBlock software. This make Otto to be a great lowcost opensource robot for exploring STEAM. 
+OttoDIY mBlock Extension is made for Otto can be programmed in Scratch Language. This make Otto to be a great lowcost opensource robot for exploring STEAM. 
 
 ![Class](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/OttoClass.jpg)
 
