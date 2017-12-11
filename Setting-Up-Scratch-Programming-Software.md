@@ -16,7 +16,7 @@ View Available Extension on mBlock Server for download, Search **OttoDIY** and C
 See Otto blocks appear in Scripts Area
 ![](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/Otto_ext_ready.jpg)
 
-  ## Step 3: Preparing for Coding 
+  ## Step 3: Prepare for Coding 
 Otto Extension now only programming in Arduino mode, this mean the Scratch code will auto-Generate to Arduino Code for Uploading to Otto Board (like Arduino IDE). For Enter Arduino Mode, Go to Edit/Arduino Mode
 ![](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/SwitchTo_Arduino_Mode.jpg)
 
