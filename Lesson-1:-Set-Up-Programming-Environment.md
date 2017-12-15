@@ -1,6 +1,6 @@
 # Installing mBlock
 
-  Download mBlock here, NOTE select right Operating System which you are using: [download](http://www.mblock.cc/software/mblock/mblock3/)
+  Download mBlock here, NOTE select right Operating System which you are using: [download mBlock](http://www.mblock.cc/software/mblock/mblock3/)
   
   Install the downloaded file and Open the software
   ![](https://github.com/stembotvn/OttoDIY_mBlock_Extension/blob/master/media/mBlock.jpg)
